@@ -233,7 +233,7 @@ Pasos resumidos:
 
 * backend/scripts/restore.sh: pide confirmación SI, pg_restore --clean --if-exists --no-owner + mongorestore --drop --nsInclude, y al final muestra conteos de alimentos/asignaciones/fichas como comprobación rápida.
 
-### 8. Desarrollo
+## 8. Desarrollo
 ### 8.1 Flujo de ramas
 * develop es la rama de integración; main recoge versiones estables.
 
